@@ -1,0 +1,60 @@
+---
+title: "Research"
+---
+
+My research focuses on statistical methods for complex and relational data, with applications in biomedical and social sciences.
+
+## Research areas
+
+- **Network robustness and community detection:** statistical validation of network partitions and clustering stability ([robin](software.qmd#robin)).
+- **Multilayer networks and data integration:** consensus and layer-specific networks, including multi-omics integration ([INetTool](software.qmd#inettool)).
+- **Attributed networks and multivariate methods:** clustering of relational data with mixed node attributes and DISTATIS-based approaches. ([NetMineR](software.qmd#netminer))
+- **Computational biostatistics:** transcriptomics and single-cell data analysis, molecular networks and precision medicine.
+- **Social statistics:** educational choices, peer relationships, academic careers and media narratives.
+
+## Research projects
+
+| Project | Research involvement / funding |
+|---|---|
+| **D34Health** — Digital Driven Diagnostics, Prognostics and Therapeutics for Sustainable Health Care | Research project participation; PRR.AP015.039, CUP B53C22006100001. |
+| **DORA** — Data integratiOn for acknowledging Risks And protecting children from violence | Research project participation; EU Citizens, Equality, Rights and Values (CERV) programme, grant 101095969. |
+| **ADViSE** — Antitumor Drugs and Vaccines from the Sea | Research project participation; POR Campania FESR 2014–2020. |
+| **Pompe disease biomarkers** | Research contribution to a non-clinical study funded by a Spark Therapeutics grant (2022). |
+
+## Research mobility
+
+::: {.mobility-timeline}
+::: {.mobility-entry}
+[2025 · 22 September – 6 October]{.eyebrow}
+
+**Erasmus+ KA1 Higher Education Staff Mobility — Uppsala University, Sweden**
+
+Research stay with Prof. Davide Vega D’Aurelio on gender diversity, academic group size and researchers’ career development using multilayer networks. Mobility towards programme and partner countries; agreement No. 2024/2024-1-IT02-KA131-HED-000209112, project code 2024-1-IT02-KA131-HED-000209112.
+:::
+
+::: {.mobility-entry}
+[2022 · February–June]{.eyebrow}
+
+**Doctoral research stay — Uppsala University, Sweden**
+
+Department of Information Technology, under the supervision of Prof. Matteo Magnani.
+:::
+
+::: {.mobility-entry}
+[2021]{.eyebrow}
+
+**CNR Short-Term Mobility Programme — Uppsala University, Sweden**
+
+Research project on network integration in collaboration with Prof. Matteo Magnani.
+:::
+
+::: {.mobility-entry}
+[2017]{.eyebrow}
+
+**Erasmus Programme — University of Ljubljana, Slovenia**
+
+Attendance of the English-taught Master's programme in Social Informatics, completing two courses: *Statistics and Data Analysis* and *New Technology in Social Science Research*.
+:::
+:::
+
+[See all awards and funding](awards.qmd) · [Scientific collaborations](collaborations.qmd) · [Publications](pubblicazioni.qmd)

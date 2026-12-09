@@ -1,0 +1,53 @@
+---
+title: "Publications"
+---
+
+[Institutional research catalogue (IRIS)](https://www.iris.unina.it/cris/rp/rp38900){.btn .btn-outline-primary} [ORCID](https://orcid.org/0000-0003-1016-460X){.btn .btn-outline-primary}
+
+
+## Articles
+
+
+- Brancaccio, N., **Policastro, V.**, Ragozini, G. et al. Soft Skills and Peer Relationships in the School Context: A Network-Based Study. Soc Indic Res 184, 38 (2026). <https://doi.org/10.1007/s11205-026-03930-9>
+
+- **V. Policastro**, D. Righelli, L. Cutillo, A. Carissimo. robin2: accelerating single-cell data clustering evaluation, Bioinformatics Advances, Volume 5, Issue 1, 2025, vbaf184, <https://doi.org/10.1093/bioadv/vbaf184>
+
+- **V. Policastro**, A. Pacca, G. Ragozini, (2025). Exploring Factors Affecting Student University Choices in Campania Region. In: Pollice, A., Mariani, P. (eds) Methodological and Applied Statistics and Demography II. SIS 2024. Italian Statistical Society Series on Advances in Statistics. Springer, Cham. <https://doi.org/10.1007/978-3-031-64350-7_54>
+
+- F. Santelli, A. Forciniti, **V. Policastro**, G. Ragozini (2025). Leaders and Parties: How Do They Speak Online?. In: Pollice, A., Mariani, P. (eds) Methodological and Applied Statistics and Demography IV. SIS 2024. Italian Statistical Society Series on Advances in Statistics. Springer, Cham. <https://doi.org/10.1007/978-3-031-64447-4_84>
+
+- **V. Policastro**, C. Angelini, M. Magnani, A. Carissimo. INet for network integration. Computational Statistics (2024). <https://doi.org/10.1007/s00180-024-01536-8>.
+
+- R. Rondinelli, **V. Policastro**, C. Scolorato. How student characteristics affect mobility choices at the university level: insights from two surveys in the campania region. Statistica Applicata- Italian Journal of Applied Statistics ISSN 2038-5587 (2023).
+
+- **V. Policastro**, D. Righelli, L. Ravà, P. Vernocchi, M. Bianchi, C. Vallone, F. Signore, M. Manco. Dietary Fatty Acids Contribute to Maintaining the Balance between Pro-Inflammatory and Anti-Inflammatory Responses during Pregnancy. Nutrients 2023, 15, 2432. <https://doi.org/10.3390/nu15112432>
+
+- **V. Policastro**, F. Santelli, G. Ragozini. Community detection analysis with robin on hashtag network. Book of short papers SIS 2023 - Statistical Learning, Sustainability and Impact Evaluation. ISBN 9788891935618AAVV.
+
+- **V. Policastro**, L. Palazzo, D. Vistocco. Detecting the partition in the extended hierarchy of a dendrogram: an application on biomedical data. Book of Short papers IES 2023. <https://dx.doi.org/10.60984/978-88-94593-36-5-IES2023>
+
+- **V. Policastro**, N. D'Angelo, G. Adelfio. “Community detection of seismic point processes”. SIS 2022 Book of Short Papers 2022. ISBN: 9788891932310
+
+- F. Musacchia, M. Karali, A. Torella, S. Laurie, **V. Policastro**, M. Pizzo, S. Beltran, G. Casari, V. Nigro, S. Banfi. VarGenius-HZD Allows Accurate Detection of Rare Homozygous or Hemizygous Deletions in Targeted Sequencing Leveraging Breadth of Coverage. Genes, 13 December 2021.
+
+- **V. Policastro**, D.Righelli, L. Cutillo, A. Carissimo, I. De Feis. “ROBustness In Network (robin): an R package for Comparison and Validation of communities.” The R Journal, 7 June 2021. <https://journal.r-project.org/articles/RJ-2021-040/>
+
+- B. Guida, M. Cataldi, L. Busetto, M.L. Aiello, M. Musella, D. Capone, S. Parolisi, **V. Policastro**, G. Ragozini and A. Belfiore, “Predictors of free-fat mass loss one year after laparoscopic sleeve gastrectomy”, Journal of Endocrinological Investigation, March 2018.
+
+## Book chapters
+
+- Nocera, G., **Policastro, V.**, Ragozini, G. (2026). Il governo dei discorsi: come cambiano i topic sulle migrazioni al variare delle legislazioni. In G. Giordano, M. Maretti, M. Misuraca and G. D. Costanzo (eds.), *Ecologie dell’odio. Razzismi e populismi nell’era digitale*. FrancoAngeli, Milan.
+
+- Brancaccio, N. et al. (2026). Giovani in transizione: territori, relazioni e scenari post-diploma. In I. Sulis, V. Tocchioni and M. P. Vitale (eds.), *Dalla scuola superiore all’università. Valutare l’influenza dei pari sulle disuguaglianze educative e sulle performance*. FrancoAngeli, Milan, ch. 3.
+
+- Brancaccio, N., **Policastro, V.**, Pacca, A., Ragozini, G., Vitale, M. P. (2026). Giovani in transizione: evidenze emerse nelle scuole campane. In the same volume, ch. 4.
+
+## Manuscripts under review
+
+- **V. Policastro**, D. Sgambato, D. Righelli, V. Della Gatta, A. Carissimo, L. Cutillo, Assessing community robustness in weighted networks. Under review.
+
+- **V. Policastro**, A. Pacca, G. Ragozini , M. P. Vitale, The Role of Individual Motivations and Relational Dimensions on Educational Choices after High School. Under review.
+
+- **V. Policastro**, R. Rondinelli, G. Ragozini, Compromise Clustering for Relational Data with Mixed Attributes. Under review.
+
+- G. Nocera, **V. Policastro**, L. Fontanella, G. Ragozini, Immigration Narratives across Changing Governments: Political Alignment and Media Framing in the Italian Press. Under review.

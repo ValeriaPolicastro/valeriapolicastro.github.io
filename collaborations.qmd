@@ -1,0 +1,137 @@
+---
+title: "Collaborations"
+toc: false
+page-layout: full
+---
+
+## Scientific memberships
+
+:::: {.institution-grid}
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials">BIOSTATHUB@UNINA</span></div>
+
+### BIOSTATHUB@UNINA
+
+[Since 2025 · University of Naples Federico II]{.eyebrow}
+
+Member of the Interdepartmental Laboratory of Medical Statistics, Epidemiology and Biostatistics.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">CNR–IAC</span><img src="https://www.iac.cnr.it/sites/default/files/inline-images/iacCNR_1.png" alt="CNR–IAC" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [National Research Council of Italy (CNR)](https://www.iac.cnr.it/)
+
+[Since 2024 · Previously 2019–2022]{.eyebrow}
+
+Research associate.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials">AISP</span></div>
+
+### [Italian Association for Population Studies (AISP)](https://aisp-sis.com/associazione-italiana-studi-di-popolazione-en/)
+
+[Since 2024]{.eyebrow}
+
+Member.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">SIS</span><img src="https://communities.isi-web.org/sites/default/files/styles/social_xx_large/public/2024-01/2024-sis.png.webp?itok=AvVm5y_-" alt="SIS" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [Italian Statistical Society (SIS)](https://www.sis-statistica.it/)
+
+[Since 2022]{.eyebrow}
+
+Member.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">WiNS</span><img src="https://pbs.twimg.com/profile_images/1405631877726105607/lkWahexX_400x400.jpg" alt="WiNS" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [Women in Network Science (WiNS)](https://sites.google.com/view/womeninnetworkscience/home)
+
+[Since 2021]{.eyebrow}
+
+Member.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials">GNCS · INdAM</span></div>
+
+### [National Group for Scientific Computing (GNCS–INdAM)](https://www.altamatematica.it/gncs/)
+
+[Since 2019]{.eyebrow}
+
+Member.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">IBS</span><img src="https://pbs.twimg.com/profile_images/1958674556505161728/Yl-Aa66e.jpg" alt="IBS" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [International Biometric Society (IBS), Italian Region](https://www.biometricsociety.org/)
+
+[2019–2022]{.eyebrow}
+
+Former member.
+:::
+::::
+
+
+## Scientific collaborations
+
+Research connections across statistics, network science, computer science and biomedical research, including current affiliations and past collaborations.
+
+:::: {.institution-grid}
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">UNINA</span><img src="https://www.convegnonazionaleaiic.it/2025/OLC/0989478442373166690049893/scent/130415_logoAff__kWIrS6d7.jpg" alt="UNINA" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [University of Naples Federico II](https://www.unina.it/en/)
+
+[Italy · Home institution]{.eyebrow}
+
+Department of Political Sciences; statistical methods, social network analysis and biomedical applications.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">CNR–IAC</span><img src="https://www.iac.cnr.it/sites/default/files/inline-images/iacCNR_1.png" alt="CNR–IAC" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [CNR – Institute for Applied Mathematics (IAC)](https://www.iac.cnr.it/)
+
+[Italy · Research affiliation]{.eyebrow}
+
+Research associate; collaborations with Annamaria Carissimo and Claudia Angelini on network methods, robustness and data integration.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">UU</span><img src="https://www.uu.se/images/18.68fc848719c987530ff3c0bb/1773136709635/x480p/UU_logo_RGB.png" alt="UU" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [Uppsala University](https://www.uu.se/en)
+
+[Sweden · Research visits]{.eyebrow}
+
+Department of Information Technology. Research with Matteo Magnani and Davide Vega D’Aurelio on network integration and academic careers.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">Leeds</span><img src="https://cdn.wpmeducation.com/53544f/05887e2308/C6B6-E08A-4D85-884F-A295.png" alt="Leeds" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [University of Leeds](https://www.leeds.ac.uk/)
+
+[United Kingdom · Research collaboration]{.eyebrow}
+
+School of Mathematics. Collaboration with Luisa Cutillo on network robustness, single-cell analysis and MSc thesis supervision.
+:::
+
+::: {.institution-card}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">TIGEM</span><img src="https://www.tigem.it/%2B%2Btheme%2B%2Btigem.theme/dist/assets/img/loghi/logo.png" alt="TIGEM" loading="lazy" onerror="this.hidden=true" /></div>
+
+### [Telethon Institute of Genetics and Medicine](https://www.tigem.it/)
+
+[Italy · Previous research collaboration]{.eyebrow}
+
+Genomic data analysis with Francesco Musacchia to identify candidate disease-causing genes in undiagnosed patients.
+:::
+::::

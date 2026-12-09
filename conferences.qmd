@@ -1,0 +1,35 @@
+---
+title: "Conferences"
+---
+
+## Conference and session organisation
+
+- **2026:** Session organiser, CIBB 2026, *Biostatistical and Artificial Intelligence Methods for Personalized Medicine and Health*.
+- **2025:** YoungARS Award jury member and Local Organising Committee secretariat, ARS’25.
+- **2024:** Session organiser and chair, 44th Sunbelt Conference, Edinburgh, *Network clustering and validation: methods and applications*; organiser of the seminar *Il racconto del calcio. Numeri*, Naples.
+- **2023:** Local Organising Committee secretariat, ARS’23.
+- **2021:** Session organiser and chair, EUSN, *Comparing and validating networks, methods and applications*.
+
+## Workshops and additional teaching
+
+- **2026:** *Introduction to Biological Network Analysis and Robustness Assessment*, BBCC Conference, Naples [Workshop material](https://github.com/ValeriaPolicastro/Workshop-BBCC2026){.btn .btn-outline-primary .btn-sm}.
+- **2025:** *Analysis of Multiplex Social Networks* (hands-on workshop), Sunbelt Conference, Paris (workshop instructor).
+- **2024:** *Network Science applied to Biological Data*, Master's programme in Biomedical Engineering, University of Naples Federico II.
+- **2023:** *R frameworks for single cell data analysis*, BBCC Conference, Naples.
+- **2022:** Bioinformatics Awareness Day (BAD), single-cell RNA-seq hackathon, University of Leeds.
+
+## Invited talks
+
+- **2026:** JADT, Palermo — *Robust community detection for topic identification in narratives of financial crisis* (specialised session).
+- **2026:** 53rd Scientific Meeting of the Italian Statistical Society — *A network-based analysis of gender inequality in academic career persistence* (specialised session).
+- **2025:** Uppsala University InfoLab — *Statistical Methods for Social Networks* (invited talk).
+- **2025:** World Economic History Congress, Lund — *Italian financial crises and national loans in wartime (1866–1918). Narrative, institutional discourse and crisis perception* (invited session).
+- **2025:** Workshop Statistics Approaches to Modern Biology. Italian Region of International Biometric Society (SIB) and BITS, Naples — *Network Methods for Biomedical Discoveries* (invited talk). 
+- **2025:** DSSR, Pescara — *Narratives on Immigration: A Comparative Analysis of Italian Press Across Different Governments* (invited session)
+- **2025:** SDS, Milan — *Analysing attributed networks via DISTATIS. A Simulation study* (invited session).
+- **2023:** IES, Pescara — *Detecting the partition in the extended hierarchy of a dendrogram: an application on biomedical data* (invited session).
+- **2023:** Young-FStat, Naples — *Network Methods: Robustness and Integration* (invited talk).
+- **2022:** Anthropologie génétique (AGène), CNRS-MNHN-Université de Paris — *INet Network Integration* (invited talk).
+- **2022:** Uppsala University — *ROBustness In Network (robin): for Comparison and Validation of Communities* (invited talk).
+
+

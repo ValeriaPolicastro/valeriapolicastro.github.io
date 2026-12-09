@@ -1,0 +1,53 @@
+---
+title: "Valeria Policastro"
+subtitle: "Researcher in Social Statistics · University of Naples Federico II"
+image: immagini/foto.jpg
+toc: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:valeria.policastro@unina.it
+    - icon: building
+      text: Institutional profile
+      href: https://www.iris.unina.it/cris/rp/rp38900
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0003-1016-460X
+    - icon: github
+      text: GitHub
+      href: https://github.com/ValeriaPolicastro
+---
+
+I am a fixed-term researcher in Social Statistics (RTDa) at the Department of Political Sciences, University of Naples Federico II, and a research associate of the National Research Council of Italy (CNR). I am also a member of *BIOSTATHUB@UNINA*, the interdepartmental Laboratory of Medical Statistics, Epidemiology and Biostatistics at the University of Naples Federico II.
+
+My research focuses on the development of statistical methods for complex and relational data, with particular emphasis on network integration, community detection and the statistical assessment of network robustness. My work spans computational biostatistics and social statistics, bringing together methodological research, applications and reproducible statistical software.
+
+I teach **Network Science** and **Computational Biostatistics** in the Master's degree programme in Statistical Sciences for Decisions.
+
+## Research interests
+
+- Network science and multilayer networks
+- Statistical validation of community detection and clustering
+- Integration of heterogeneous and multi-omics data
+- Statistical methods for attributed networks
+- Biomedical and genomic data analysis
+- Social network analysis, educational choices and academic careers
+
+## Education
+
+- **PhD**, Medical Statistics, University of Campania Luigi Vanvitelli (2019–2022). Thesis: *Network Methods for Biomedical Discoveries*. Doctor Europaeus certification.
+- **Second-level university Master's degree**, Medical Statistics and Genomics, University of Pavia (2017–2019).
+- **Master's degree**, Statistical Sciences for Decisions, University of Naples Federico II (2015–2017).
+- **Bachelor's degree**, Statistics, University of Naples Federico II (2011–2014).
+
+## Explore my work
+
+[Research](ricerca.qmd){.btn .btn-outline-primary} [Publications](pubblicazioni.qmd){.btn .btn-outline-primary} [R packages](software.qmd){.btn .btn-outline-primary}
+
+## Contact
+
+Department of Political Sciences, University of Naples Federico II, Naples, Italy. For research collaborations, please [email me](mailto:valeria.policastro@unina.it).

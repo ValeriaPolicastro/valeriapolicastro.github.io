@@ -1,0 +1,87 @@
+---
+title: "R packages"
+toc: false
+---
+
+Open-source R packages for statistical network analysis, integration and reproducible research.
+
+:::::: {.software-collection}
+
+::::: {.package-card .package-robin #robin}
+::: {.package-logo}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">robin</span><img src="https://raw.githubusercontent.com/ValeriaPolicastro/robin/master/man/img/logoRobin.png" alt="robin package logo" loading="lazy" onerror="this.hidden=true" /></div>
+:::
+
+:::: {.package-content}
+[2019 · R package]{.eyebrow}
+
+## robin {#robin-title .package-title .unnumbered}
+
+[ROBustness In Network]{.package-subtitle}
+
+Statistical assessment of community detection and clustering stability through network perturbation, including methods for evaluating single-cell clustering.
+
+[Community detection]{.package-tag} [Robustness]{.package-tag} [Single-cell data]{.package-tag}
+
+[GitHub](https://github.com/ValeriaPolicastro/robin){.btn .btn-outline-primary .btn-sm} [CRAN](https://CRAN.R-project.org/package=robin){.btn .btn-outline-primary .btn-sm} [Documentation](https://valeriapolicastro.r-universe.dev/robin){.btn .btn-outline-primary .btn-sm}
+
+::: {.package-papers}
+**Related publications**
+
+- [ROBustness In Network (robin): an R Package for Comparison and Validation of Communities](https://journal.r-project.org/articles/RJ-2021-040/), *The R Journal*, 2021.
+- [robin2: accelerating single-cell data clustering evaluation](https://doi.org/10.1093/bioadv/vbaf184), *Bioinformatics Advances*, 2025.
+:::
+::::
+:::::
+
+::::: {.package-card .package-inet #inettool}
+::: {.package-logo}
+<div class="logo-tile"><span class="logo-initials" aria-hidden="true">INetTool</span><img src="https://raw.githubusercontent.com/ValeriaPolicastro/Images/master/images/INetTool_Logo.png" alt="INetTool package logo" loading="lazy" onerror="this.hidden=true" /></div>
+:::
+
+:::: {.package-content}
+[2022 · R package]{.eyebrow}
+
+## INetTool {#inettool-title .package-title .unnumbered}
+
+[Integration Network]{.package-subtitle}
+
+Integration of multilayer networks to identify shared and layer-specific relational structures, with applications to heterogeneous and multi-omics data.
+
+[Multilayer networks]{.package-tag} [Data integration]{.package-tag} [Multi-omics]{.package-tag}
+
+[GitHub](https://github.com/ValeriaPolicastro/INet-Tool){.btn .btn-outline-primary .btn-sm} [CRAN](https://CRAN.R-project.org/package=INetTool){.btn .btn-outline-primary .btn-sm} [Documentation](https://valeriapolicastro.r-universe.dev/INetTool){.btn .btn-outline-primary .btn-sm}
+
+::: {.package-papers}
+**Related publication**
+
+- [INet for network integration](https://doi.org/10.1007/s00180-024-01536-8), *Computational Statistics*, 2024.
+:::
+::::
+:::::
+
+::::: {.package-card .package-netminer #netminer}
+::: {.package-logo}
+<div class="logo-tile"><img src="immagini/netminer.png" alt="NetMineR package logo" loading="lazy" /></div>
+:::
+
+:::: {.package-content}
+[2026 · R package]{.eyebrow}
+
+## NetMineR {#netminer-title .package-title .unnumbered}
+
+[Statistical network analysis]{.package-subtitle}
+
+Software for statistical network analysis.
+
+[Network science]{.package-tag} [Statistical methods]{.package-tag}
+
+[GitHub](https://github.com/ValeriaPolicastro/NetMineR){.btn .btn-outline-primary .btn-sm}
+
+::: {.package-papers}
+Author, creator and maintainer.
+:::
+::::
+:::::
+
+::::::

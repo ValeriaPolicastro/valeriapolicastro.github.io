@@ -1,0 +1,36 @@
+---
+title: "Teaching"
+---
+
+## University teaching
+
+University of Naples Federico II, Department of Political Sciences.
+
+| Course | Degree programme | ECTS | Contact hours | Period |
+|---|---|:---:|:---:|---|
+| **Computational Biostatistics** | MSc in Statistical Sciences for Decisions (LM-82) | 6 | 36 | Since 2024 |
+| **Network Science** | MSc in Statistical Sciences for Decisions (LM-82) | 6 | 36 | Since 2023 |
+| SAS and R Laboratory | BSc in Statistics for Business and Society (L-41) | 6 | 42 | 2023 |
+
+## Thesis supervision
+
+I supervise Master's theses in Statistical Sciences for Decisions, particularly on network analysis, statistical learning, clustering validation and biomedical data integration.
+
+### Master's theses — supervisor
+
+**2026**
+
+- Comparing methods for cell type annotation in single-cell data.
+- A new factor-based method for data integration: an application to omics data.
+
+**2025**
+
+- New methods for data integration: an application to cancer data. **Winner of the 2026 Italian Statistical Society Master's thesis prize in memory of Prof. Agostino Tarsitano.**
+- New approaches to robustness analysis in weighted network clustering.
+- Statistical methods for the shelf life of a pharmaceutical product.
+
+### Master's theses — co-supervisor
+
+- **2026:** Scientific collaboration among Italian social statisticians and demographers: a co-authorship network analysis.
+- **2025:** Synthetic data in biomedical research: deep learning methods and applications for synthetic image generation.
+- **2021:** International co-supervision of two MSc theses in Data Science and Analytics, University of Leeds, with Prof. Luisa Cutillo.

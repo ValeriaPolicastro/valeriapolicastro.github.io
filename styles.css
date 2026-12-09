@@ -1,0 +1,104 @@
+/* Academic website: restrained blue-grey background, responsive cards. */
+:root {
+  --site-bg: #f3f6fa;
+  --site-glow: #e3edf6;
+  --site-card: #ffffff;
+  --site-edge: #dce5ef;
+  --site-accent: #356788;
+  --site-muted: #52677b;
+  --site-shadow: 0 5px 22px rgba(34, 57, 82, .055);
+}
+body.quarto-dark, [data-bs-theme="dark"] {
+  --site-bg: #202630;
+  --site-glow: #29394b;
+  --site-card: #292f39;
+  --site-edge: #434f60;
+  --site-accent: #9ac9eb;
+  --site-muted: #bac9d8;
+  --site-shadow: 0 5px 22px rgba(0, 0, 0, .13);
+}
+body {
+  background-color: var(--site-bg);
+  background-image: radial-gradient(ellipse at 92% 0%, var(--site-glow), transparent 55%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.navbar-title { font-weight: 650; letter-spacing: -.025em; }
+.navbar .nav-link { font-size: .94rem; }
+#quarto-content { background: transparent; }
+main.content { padding-bottom: 2rem; }
+.quarto-title h1.title { letter-spacing: -.035em; font-weight: 650; }
+main h2 { margin-top: 2.1rem; border-bottom-color: var(--site-edge); }
+main li { margin-bottom: .35rem; }
+.eyebrow { font-size: .77rem; font-weight: 650; letter-spacing: .035em; color: var(--site-muted); }
+.institution-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); gap: 1.15rem; align-items: stretch; margin: 1.15rem 0 2.2rem; }
+.institution-card, .package-card, .award-card {
+  background: var(--site-card); border: 1px solid var(--site-edge); border-radius: 12px; box-shadow: var(--site-shadow);
+}
+.institution-card { padding: 1.15rem; display: flex; flex-direction: column; }
+.institution-card h3 { font-size: 1.08rem; margin: .95rem 0 .4rem; line-height: 1.35; }
+.institution-card h3 a { text-decoration: none; }
+.institution-card p { margin-bottom: .55rem; font-size: .94rem; }
+.institution-card p:last-child { margin-bottom: 0; }
+.logo-tile { position: relative; display: grid; place-items: center; min-height: 110px; height: 110px; border: 1px solid #e8edf2; background: #fff; border-radius: 8px; overflow: hidden; }
+.logo-initials { grid-area: 1/1; color: #355875; font-weight: 700; font-size: 1.12rem; letter-spacing: .025em; text-align: center; }
+.logo-tile img { grid-area: 1/1; z-index: 1; background: white; width: 100%; height: 100%; max-height: 110px; object-fit: contain; padding: 10px 14px; box-sizing: border-box; }
+.logo-tile img[hidden] { display: none; }
+.package-card { display: flex; align-items: flex-start; gap: 1.55rem; padding: 1.4rem; margin: .85rem 0 1.8rem; }
+.package-logo { flex: 0 0 165px; }
+.package-logo .logo-tile { min-height: 165px; height: 165px; }
+.package-logo .logo-tile img { max-height: 165px; padding: 12px; }
+.package-content { flex: 1; min-width: 0; }
+.package-content p:last-child, .package-content ul:last-child { margin-bottom: 0; }
+.package-content ul { font-size: .94rem; padding-left: 1.3rem; }
+.award-card { border-left: 3px solid var(--site-accent); padding: 1.1rem 1.35rem; margin: 1rem 0; }
+.award-card h3 { font-size: 1.24rem; margin: .25rem 0 .6rem; }
+.award-card p:last-child { margin-bottom: 0; }
+.award-highlight { border-left-width: 5px; }
+.btn { margin: .15rem .15rem .15rem 0; border-radius: .35rem; }
+@media (max-width: 600px) {
+  .package-card { flex-direction: column; gap: 1rem; }
+  .package-logo { flex-basis: auto; width: 165px; align-self: center; }
+  .institution-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: white !important; color: black !important; }
+  .navbar, .sidebar, .page-footer, #quarto-margin-sidebar { display: none !important; }
+  .institution-card, .package-card, .award-card { box-shadow: none; break-inside: avoid; }
+}
+
+
+/* Research mobility, grants and R package showcase. */
+.mobility-timeline { margin: 1.4rem 0 1.7rem .45rem; padding-left: 1.45rem; border-left: 2px solid var(--site-edge); }
+.mobility-entry { position: relative; margin-bottom: 1.55rem; padding: 1rem 1.25rem; background: var(--site-card); border: 1px solid var(--site-edge); border-radius: 12px; box-shadow: var(--site-shadow); }
+.mobility-entry::before { content: ""; position: absolute; width: 11px; height: 11px; background: var(--site-accent); border-radius: 50%; left: calc(-1.45rem - 7px); top: 1.4rem; }
+.mobility-entry p:last-child { margin-bottom: 0; }
+.grant-reference { color: var(--site-muted); font-size: .82rem; overflow-wrap: anywhere; }
+.funding-card { border-left-color: var(--site-accent); }
+.software-collection { display: grid; gap: 1.35rem; margin-top: 1.7rem; }
+.software-collection .package-card { --package-accent: #356788; position: relative; display: grid; grid-template-columns: minmax(125px, 180px) minmax(0, 1fr); align-items: start; gap: clamp(1.25rem, 3vw, 2rem); padding: clamp(1.15rem, 3vw, 1.75rem); margin: 0; border-top: 3px solid var(--package-accent); border-radius: 16px; }
+.software-collection .package-inet { --package-accent: #518b8b; }
+.software-collection .package-netminer { --package-accent: #d18468; }
+.software-collection .package-logo { width: 100%; padding-top: .2rem; }
+.software-collection .logo-tile { height: auto; min-height: 0; aspect-ratio: 1 / 1.12; border: 0; border-radius: 12px; }
+.software-collection .logo-tile img { max-height: none; padding: 10px; }
+.software-collection h2.package-title { font-size: 1.85rem; line-height: 1.1; font-weight: 700; letter-spacing: -.035em; margin: .25rem 0 .4rem; border: 0; padding: 0; }
+.package-subtitle { color: var(--site-muted); font-weight: 600; }
+.package-tag { display: inline-block; font-size: .76rem; font-weight: 600; color: var(--site-muted); border: 1px solid var(--site-edge); background: var(--site-bg); border-radius: 20px; padding: .2rem .65rem; margin: 0 .2rem .35rem 0; }
+.software-collection .btn { font-weight: 600; padding: .4rem .8rem; border-radius: 7px; }
+.package-papers { border-top: 1px solid var(--site-edge); padding-top: .9rem; margin-top: 1rem; font-size: .91rem; }
+.package-papers p { margin-bottom: .45rem; }
+.package-papers li { margin-bottom: .35rem; }
+@media (max-width: 600px) {
+  .software-collection .package-card { grid-template-columns: minmax(0, 1fr); }
+  .software-collection .package-logo { width: 132px; justify-self: center; }
+  .mobility-timeline { padding-left: 1rem; }
+  .mobility-entry::before { left: calc(-1rem - 7px); }
+}
+/* Network background */
+
+body {
+  background-color: #f7fafb;
+  isolation: isolate;
+}
+

@@ -1,0 +1,77 @@
+---
+title: "Awards & Funding"
+toc: true
+---
+
+
+::: {.award-card .award-highlight}
+[2026]{.eyebrow}
+
+### Agostino Tarsitano Master's Thesis Prize
+
+**Italian Statistical Society (SIS)** — awarded to a Master's thesis I supervised in 2025, *New methods for data integration: an application to cancer data*.
+
+[Thesis supervision](didattica.qmd#thesis-supervision)
+:::
+
+
+
+::: {.award-card .funding-card}
+[2025]{.eyebrow}
+
+### Erasmus+ KA1 Higher Education Staff Mobility
+
+Funding for a research stay at Uppsala University, Sweden (22 September–6 October 2025), in collaboration with Prof. Davide Vega D’Aurelio. The project investigated how gender diversity and academic group size influence researchers’ career development through multilayer network analysis.
+
+[Mobility towards programme and partner countries · Agreement No. 2024/2024-1-IT02-KA131-HED-000209112 · Project code: 2024-1-IT02-KA131-HED-000209112.]{.grant-reference}
+:::
+
+::: {.award-card .funding-card}
+[September 2024 – September 2025]{.eyebrow}
+
+### GNCS Visiting Professors Grant
+
+Funding approved by the GNCS Scientific Council to support the visit of Prof. Luisa Cutillo (senior visitor), Department of Statistics, School of Mathematics, University of Leeds, UK.
+
+[CUP E53C23001670001]{.grant-reference}
+:::
+
+
+::: {.award-card}
+[2023]{.eyebrow}
+
+### Best Presentation Award
+
+ARS’23 — *INet for Network Integration*. Award supported by the VADISTAT Association for Simona Balbi.
+:::
+
+
+::: {.award-card .funding-card}
+[July 2023 – July 2024]{.eyebrow}
+
+### GNCS Conference, School, Workshop and Seminar Participation Grant
+
+Funding approved by the GNCS Scientific Council to support participation in CIBB 2023, the 18th Conference on Computational Intelligence Methods for Bioinformatics & Biostatistics, held in Padua, Italy, on 6–8 September 2023.
+
+[CUP E53C22001930001]{.grant-reference}
+:::
+
+::: {.award-card .funding-card}
+[2020 approval · 2021 mobility programme]{.eyebrow}
+
+### CNR Short-Term Mobility Programme
+
+Research mobility funding for Uppsala University, Sweden, following a favourable assessment by the CNR Expert Committee. The 2021 programme supported my research project *New Statistical Methodologies for Network Integration* to collaborate with Prof. Matteo Magnani.
+
+[Protocol No. 0058027/2020, dated 23 September 2020.]{.grant-reference}
+:::
+
+::: {.award-card .funding-card}
+[2017]{.eyebrow}
+
+### Erasmus Programme
+
+Academic mobility at the University of Ljubljana, Slovenia, attending the English-taught Master's programme in Social Informatics.
+:::
+
+

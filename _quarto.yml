@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+
+lang: en
+website:
+  title: "Valeria Policastro"
+  description: "Research in statistics, network science, data integration and computational biostatistics."
+  # Set site-url to the actual published URL before enabling an RSS feed.
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research"
+        href: ricerca.qmd
+      - text: "Publications"
+        href: pubblicazioni.qmd
+      - text: "Software"
+        href: software.qmd
+      - text: "Awards"
+        href: awards.qmd
+      - text: "Conferences"
+        href: conferences.qmd
+      - text: "Teaching"
+        href: didattica.qmd
+      - text: "Collaborations"
+        href: collaborations.qmd
+    right:
+      - icon: envelope
+        href: mailto:valeria.policastro@unina.it
+        aria-label: "Email"
+      - icon: github
+        href: https://github.com/ValeriaPolicastro
+        aria-label: "GitHub"
+  page-footer:
+    left: "© 2026 Valeria Policastro"
+    right: "Built with [Quarto](https://quarto.org)"
+  search:
+    location: navbar
+    type: overlay
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-title: "On this page"
